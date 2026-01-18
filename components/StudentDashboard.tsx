@@ -1584,9 +1584,4 @@ export const StudentDashboard: React.FC<Props> = ({ user, dailyStudySeconds, onS
                     } else {
                         showAlert(`Subject ${res.subject} not available in your stream.`, 'ERROR');
                     }
-                }} 
-            />
-        )}
-    </div>
-  );
-};
+                
